@@ -1,0 +1,32 @@
+# Una etiqueta por línea (se permite Ñ). Las líneas que empiezan con # se ignoran.
+# Fase 1 = letras estáticas: comenta con # las que en LSCh llevan movimiento.
+A
+B
+C
+D
+E
+F
+# G
+H
+I
+# J
+K
+L
+M
+N
+# Ñ
+O
+P
+Q
+R
+# S
+T
+U
+V
+W
+# X
+Y
+# Z
+# NADA = mano en reposo o en transición entre letras.
+# Ayuda a que el intérprete no escriba una letra cada vez que la mano pasa por la cámara.
+NADA

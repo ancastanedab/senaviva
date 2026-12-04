@@ -1,0 +1,23 @@
+# SeñaViva — Python 3.14 en Windows (versiones probadas)
+# Instalar:  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Fase 1
+mediapipe==1.2.3
+# mediapipe no trae OpenCV; usamos contrib. No instalar ademas opencv-python (chocan los dos cv2)
+opencv-contrib-python==5.1.0.95
+numpy==2.5.5
+pillow==13.0.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+
+# Fase 2 — voz (Piper) y oyente -> texto (faster-whisper)
+piper-tts==1.8.0
+sounddevice==0.5.6
+faster-whisper==1.2.1
+# faster-whisper (ctranslate2) necesita cuBLAS/cuDNN de CUDA 12 (torch trae los de 13); escuchar.py los registra
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.28.1.4
+
+# Fase 2 — PyTorch con CUDA 13.0 (RTX 3060) desde el indice de PyTorch
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1+cu130

@@ -1,0 +1,15 @@
+# Fase 2 — señas con movimiento. Una etiqueta por línea (se permite Ñ). # = comentario.
+# Letras con movimiento (las que comentaste en etiquetas.txt):
+G
+J
+Ñ
+S
+X
+Z
+# NADA = movimientos sin significado: transiciones entre letras, bajar/subir la mano, rascarse, etc.
+# (las tomas estáticas de datos\capturas.csv también se usan como NADA automáticamente)
+NADA
+# Palabras: agrega aquí las que quieras (en mayúsculas, sin espacios), por ejemplo:
+# HOLA
+# GRACIAS
+# CHAO

@@ -1,0 +1,23 @@
+# entorno
+.venv/
+__pycache__/
+*.pyc
+
+# tomas grabadas (coordenadas de la mano de quien graba): quedan solo en el PC
+datos/
+
+# modelos que se descargan solos la primera vez
+modelos/hand_landmarker.task
+modelos/voces/
+modelos/whisper/
+modelos/*.part
+# respaldos de modelos
+modelos/*_v[0-9]*.joblib
+
+# el paper es de sus autores (ver README)
+Paper.pdf
+
+# varios
+*.mp4
+*.wav
+.claude/settings.local.json
