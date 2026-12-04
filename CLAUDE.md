@@ -39,6 +39,16 @@ Mejora el enfoque del paper `Paper.pdf` (Rojas, Mamani, Aracena — Ingeniare 20
 - Rendimiento medido en Fase 0: ~30 FPS (límite de la webcam).
 - Cámara: `cv2.VideoCapture(i, cv2.CAP_DSHOW)` (abre más rápido en Windows que MSMF).
 
+## Repositorio
+- Público: https://github.com/ancastanedab/senaviva (licencia GPL-3.0). `main` protegida con una regla
+  ("Proteger main"): solo por PR, sin push forzado ni borrado. **El usuario mezcla los PRs**: trabajar en una rama,
+  abrir el PR y no mezclarlo.
+- Commits firmados con el Gmail del usuario (config local del repo). **Commits y PRs sin "Co-Authored-By" ni
+  "Generated with Claude Code".**
+- No se suben: `datos/` (tomas del usuario), `Paper.pdf`, `.venv`, modelos descargables. Sí se suben los modelos
+  entrenados y `modelos/avatar_formas.npz` (poses del avatar, para que funcione sin `datos/`; `avatar.py` lo
+  actualiza solo si cambió).
+
 ## Mejoras respecto al paper
 
 | Paper | SeñaViva |

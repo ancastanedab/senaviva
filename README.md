@@ -42,7 +42,7 @@ letras con movimiento **99,4 %**.
 ## Instalación
 
 ```powershell
-git clone https://github.com/<usuario>/senaviva.git
+git clone https://github.com/ancastanedab/senaviva.git
 cd senaviva
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
